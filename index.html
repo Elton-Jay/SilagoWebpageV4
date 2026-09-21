@@ -25,11 +25,7 @@
       body {
         margin: 0;
         font-family: Arial, Helvetica, sans-serif;
-        /* Added background image with a light overlay and fixed attachment */
-        background: 
-          linear-gradient(rgba(253, 247, 237, 0.88), rgba(238, 249, 255, 0.88)),
-          url("images/silago_mountain.jpg") no-repeat center center fixed;
-        background-size: cover;
+        background: linear-gradient(#fdf7ed, #eef9ff);
         color: #1f2937;
         line-height: 1.7;
       }
@@ -106,7 +102,7 @@
           style="display: flex; flex-wrap: wrap; gap: 18px; font-weight: 600"
         >
           <a href="#history">History</a>
-          <a href="#culture">Culture</a>
+          <a href="#highlights">Highlights</a>
           <a href="#gallery">Gallery</a>
           <a href="#map">Map</a>
           <a href="#contact">Contact</a>
@@ -189,7 +185,8 @@
                 margin-top: 28px;
               "
             >
-              <a
+              <button
+                type="button"
                 class="btn btn-primary"
                 style="
                   display: inline-flex;
@@ -197,17 +194,18 @@
                   justify-content: center;
                   padding: 14px 22px;
                   border-radius: 999px;
+                  font: inherit;
                   font-weight: 700;
                   border: 2px solid transparent;
                   background: #0d3b66;
                   color: #fff;
+                  cursor: pointer;
                 "
-                href="https://en.wikipedia.org/wiki/Silago"
-                target="_blank"
+                onclick="window.open('https://en.wikipedia.org/wiki/Silago', '_blank', 'noopener');"
                 title="Learn about Silago"
               >
                 Explore Silago
-              </a>
+              </button>
               <a
                 class="btn btn-secondary"
                 style="
@@ -369,7 +367,7 @@ Favorite for: nature, local culture, and welcoming communities</pre
         </div>
       </section>
 
-      <section id="culture" style="padding: 52px 0">
+      <section id="highlights" style="padding: 52px 0">
         <div
           class="container"
           style="max-width: 1200px; margin: 0 auto; padding: 0 24px"
@@ -382,7 +380,7 @@ Favorite for: nature, local culture, and welcoming communities</pre
                 margin: 0 0 14px;
               "
             >
-              Culture, Food & Lifestyle
+              Highlights
             </h2>
           </div>
 
@@ -405,7 +403,7 @@ Favorite for: nature, local culture, and welcoming communities</pre
               "
             >
               <img
-                src="images/silago_waters.webp"
+                src="images/silagoWaters.webp"
                 alt="Colorful coral reef and fish in Silago waters"
                 width="500"
                 height="300"
@@ -434,19 +432,20 @@ Favorite for: nature, local culture, and welcoming communities</pre
               "
             >
               <img
-                src="images/silago_mountain.jpg"
-                alt="Misty green hills and mountain landscape in Silago"
+                src="images/peladaRock3.jpg"
+                alt="Pelada Rock surrounded by blue sea in Silago"
                 width="500"
                 height="300"
                 style="height: 180px; width: 100%; object-fit: cover"
               />
               <div class="card-body" style="padding: 18px 18px 22px">
                 <h3 style="color: #0d3b66; margin: 0 0 10px; font-size: 1.3rem">
-                  Hulyana's Hills
+                  Pelada Rock
                 </h3>
                 <p>
-                  Hulyana's Hills offer wide views of misty green mountains and
-                  peaceful countryside scenery.
+                  Pelada Rock is a striking coastal landmark surrounded by clear
+                  blue waters, making it a beautiful place to enjoy Silago's
+                  natural scenery.
                 </p>
               </div>
             </article>
@@ -462,7 +461,7 @@ Favorite for: nature, local culture, and welcoming communities</pre
               "
             >
               <img
-                src="images/silago_forest.jpg"
+                src="images/silagoForest.jpg"
                 alt="Aerial view of forest and rice terraces in Silago"
                 width="500"
                 height="300"
@@ -502,9 +501,6 @@ Favorite for: nature, local culture, and welcoming communities</pre
           <picture>
             <source
               media="(max-width: 700px)"
-              srcset="
-                https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80
-              "
             />
             <img
               src="images/peladaRock.png"
@@ -576,17 +572,15 @@ Favorite for: nature, local culture, and welcoming communities</pre
                 src="images/silago map.png"
                 alt="Map style illustration of a hometown"
                 width="768"
-                height="473"
+                height="673"
                 style="width: 100%; height: auto"
-                usemap="#hometown-map"
+                usemap="#image-map"
               />
 
-              <img src="silago map.png" usemap="#image-map">
-
               <map name="image-map">
-                  <area target="_self" alt="Pelada Rock" title="Pelada Rock" href="" coords="687,128,792,129,792,163,687,162" shape="poly">
+                  <area target="_self" alt="Pelada Rock" title="Pelada Rock" href="peladaRock.html" coords="687,128,792,129,792,163,687,162" shape="poly">
                   <area target="_self" alt="Hulayan's Hills" title="Hulayan's Hills" href="hulyana'sHills.html" coords="529,177,633,178,635,205,530,203" shape="poly">
-                  <area target="_blank" alt="Silago Long Beach" title="Silago Long Beach" href="" coords="571,220,703,222,703,250,572,248" shape="poly">
+                  <area target="_blank" alt="Silago Long Beach" title="Silago Long Beach" href="silagoLongBeach.html" coords="571,220,703,222,703,250,572,248" shape="poly">
               </map>
             </div>
 
